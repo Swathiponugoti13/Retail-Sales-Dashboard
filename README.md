@@ -107,6 +107,26 @@ Interactive Filters (Slicers):
 - Developed interactive Power BI dashboards using KPIs, charts, and slicers.
 - Strengthened end-to-end data analytics and business problem-solving skills.
 
+
+# Repository Structure 
+
+Retail-Sales-Analysis/
+│
+├── README.md
+│
+├── Dataset/
+│   ├── Raw_Retail_Sales.xlsx
+│   └── Cleaned_Retail_Sales.xlsx
+│
+├── SQL/
+│   └── Retail_Sales_Analysis.sql
+│
+├── PowerBI/
+│   └── Retail_Sales_Dashboard.pbix
+│
+└── Screenshots/
+    └── Retail_Sales_Dashboard.png
+
 # Author
 
 Swathi Ponugoti
